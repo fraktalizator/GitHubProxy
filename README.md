@@ -1,6 +1,6 @@
 # GitHub Repositories Proxy API
 
-A simple REST API acting as a proxy to fetch GitHub repositories for a specific user. It filters out forked repositories and retrieves branch details (name and last commit SHA) for each valid repository.
+A simple REST API acting as a proxy to fetch GitHub (backing api v3) repositories for a specific user. It filters out forked repositories and retrieves branch details (name and last commit SHA) for each valid repository.
 
 This project was built adhering strictly to the provided requirements, avoiding over-engineering, and keeping the architecture as straightforward as possible.
 
